@@ -190,6 +190,24 @@ make appimage       # build/appimage/*.AppImage
 Standalone binaries (PyInstaller) are produced by the CI workflow in
 [.github/workflows/build.yml](.github/workflows/build.yml).
 
+## Uninstall
+
+Remove Image Scrub with the same tool you installed it with:
+
+| Format | Uninstall |
+| --- | --- |
+| Debian / Ubuntu / Mint (`.deb`) | `sudo apt remove image-scrub` (or `sudo dpkg -r image-scrub`) |
+| Fedora / RHEL / openSUSE (`.rpm`) | `sudo dnf remove image-scrub` |
+| Arch / Manjaro (PKGBUILD) | `sudo pacman -R image-scrub` |
+| NixOS / Nix (flake) | `nix profile remove image-scrub` (list entries with `nix profile list`) |
+| Flatpak | `flatpak uninstall com.vanguardarts.ImageScrub` |
+| AppImage | delete the `.AppImage` file |
+| Portable (`./install.sh`) | `./uninstall.sh` |
+
+The standalone Windows / macOS / Linux binaries (PyInstaller builds) are not
+installed system-wide — just delete the executable or the folder you extracted.
+
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Contributions welcome; by contributing you
