@@ -3,7 +3,7 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
-VERSION="${VERSION:-0.4.0}"
+VERSION="${VERSION:-0.5.0}"
 OUT="build/deb/image-scrub_${VERSION}_all.deb"
 STAGE="build/deb/root"
 LIBDIR="usr/lib/image-scrub"

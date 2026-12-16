@@ -1,5 +1,5 @@
 Name:           image-scrub
-Version:        0.4.0
+Version:        0.5.0
 Release:        1%{?dist}
 Summary:        Detect and strip provenance metadata (C2PA/EXIF/XMP/IPTC) from images
 License:        MIT
@@ -67,6 +67,9 @@ done
 %{_datadir}/icons/hicolor/512x512/apps/image-scrub.png
 
 %changelog
+* Thu Dec 17 2026 Vanguard Arts SRL <https://vanguardarts.vip/> - 0.5.0-1
+- First release under the image-scrub name.
+
 * Sun Nov 22 2026 Vanguard Arts SRL <https://vanguardarts.vip/> - 0.4.0-1
 - Detector plugins: OpenAI Content Provenance API (C2PA + SynthID) and
   Meta Stable Signature pixel-watermark decoder; optional c2pa-python

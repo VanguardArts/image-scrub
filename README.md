@@ -161,18 +161,18 @@ prov = analyze("photo.png")           # deep C2PA/EXIF/XMP report (viewer)
 
 ## Install
 
-> **The latest release (0.4.0) still uses this app's earlier name,
-> `provenance-scrubber`.** Its files, package and commands all have that name
-> (`provenance-scrubber` and `provenance-scrubber-gui`). Use it in place of
-> `image-scrub` below. To get the `image-scrub` name today, install from source.
+> **Coming from 0.4.0 or earlier?** This app used to be called
+> `provenance-scrubber`. Remove that version first
+> (`sudo apt remove provenance-scrubber` or `sudo dnf remove provenance-scrubber`),
+> then install this one. The command is now `image-scrub`.
 
 Every release ships native packages for all major distro families, plus
 standalone binaries (no Python needed) for Linux, Windows and macOS (CLI + GUI).
 
 | Distro family | Format | Install |
 |---|---|---|
-| Debian / Ubuntu / Mint | `.deb` | `sudo dpkg -i image-scrub_*.deb` |
-| Fedora / RHEL / openSUSE | `.rpm` | `sudo dnf install image-scrub-*.rpm` |
+| Debian / Ubuntu / Mint | `.deb` | `sudo apt install ./image-scrub_*_all.deb` |
+| Fedora / RHEL / openSUSE | `.rpm` | `sudo dnf install ./image-scrub-*.rpm` |
 | Arch / Manjaro | `PKGBUILD` | build with `makepkg`, then `sudo pacman -U image-scrub-*.pkg.tar.zst` |
 | NixOS / Nix | flake | `nix profile install github:VanguardArts/image-scrub` |
 | Any distro | Flatpak | build with `make flatpak` (not attached to releases) |
