@@ -95,11 +95,17 @@ jobs:
           pattern: image-scrub-*
           merge-multiple: true
 
+      - name: Take the release notes from the changelog
+        run: |
+          awk -v v="${GITHUB_REF_NAME#v}" '/^## \[/{p=index($0,"["v"]")} p && !/^## \[/' CHANGELOG.md > notes.md
+          test -s notes.md
+
       - uses: softprops/action-gh-release@v2
         with:
+          body_path: notes.md
           files: |
             image-scrub-cli-*
             image-scrub-gui-*
             build/deb/*.deb
             build/rpm/RPMS/noarch/*.rpm
-          generate_release_notes: true
+          fail_on_unmatched_files: true
