@@ -161,6 +161,11 @@ prov = analyze("photo.png")           # deep C2PA/EXIF/XMP report (viewer)
 
 ## Install
 
+> **The latest release (0.4.0) still uses this app's earlier name,
+> `provenance-scrubber`.** Its files, package and commands all have that name
+> (`provenance-scrubber` and `provenance-scrubber-gui`). Use it in place of
+> `image-scrub` below. To get the `image-scrub` name today, install from source.
+
 Every release ships native packages for all major distro families, plus
 standalone binaries (no Python needed) for Linux, Windows and macOS (CLI + GUI).
 
@@ -168,10 +173,10 @@ standalone binaries (no Python needed) for Linux, Windows and macOS (CLI + GUI).
 |---|---|---|
 | Debian / Ubuntu / Mint | `.deb` | `sudo dpkg -i image-scrub_*.deb` |
 | Fedora / RHEL / openSUSE | `.rpm` | `sudo dnf install image-scrub-*.rpm` |
-| Arch / Manjaro | `PKGBUILD` | `pacman -U image-scrub-*.pkg.tar.zst` |
+| Arch / Manjaro | `PKGBUILD` | build with `makepkg`, then `sudo pacman -U image-scrub-*.pkg.tar.zst` |
 | NixOS / Nix | flake | `nix profile install github:VanguardArts/image-scrub` |
-| Any distro | Flatpak | `flatpak install com.vanguardarts.ImageScrub` |
-| Any distro (portable) | AppImage | download `image-scrub-*.AppImage` |
+| Any distro | Flatpak | build with `make flatpak` (not attached to releases) |
+| Any distro (portable) | AppImage | build with `make appimage` (not attached to releases) |
 | Any Linux (no root) | portable | `./install.sh` (installs to `~/.local`) |
 
 Installed commands: `image-scrub` (CLI) and `image-scrub-gui`
@@ -210,10 +215,12 @@ installed system-wide — just delete the executable or the folder you extracted
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Contributions welcome; by contributing you
+[MIT](LICENSE) © 2026 [Vanguard Arts SRL](https://vanguardarts.vip/). Contributions welcome; by contributing you
 agree your changes are released under the same license.
 
 ## Vanguard Arts
 
+Image Scrub is made by **Vanguard Arts SRL**.
+
 - **Website:** https://vanguardarts.vip/
-- **Support:** [https://vanguardarts.vip/contact](https://vanguardarts.vip/contact)
+- **Contact and support:** https://vanguardarts.vip/contact
